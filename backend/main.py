@@ -8,6 +8,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from routes import screenshot, generate_code, home, evals, user, subscription
 
+import utils.transport
+import utils.session
 app = FastAPI(docs_url="/docs", redoc_url="/redoc")
 # Configure CORS settings
 app.add_middleware(
